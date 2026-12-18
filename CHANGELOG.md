@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Updates to extents for USA
 
 ## [1.7.2] - 2026-11-30
 ### Changed
