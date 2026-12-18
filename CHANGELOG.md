@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+## [1.7.3] - 2026-12-18
 ### Changed
 - Updates to extents for USA
 
@@ -63,7 +65,8 @@
 ## 1.0.0 - 2021-04-25
 Initial release
 
-[Unreleased]: https://github.com/dvdoug/PHPCoordNorthAmerica/compare/v1.7.2...HEAD
+[Unreleased]: https://github.com/dvdoug/PHPCoordNorthAmerica/compare/v1.7.3...HEAD
+[1.7.3]: https://github.com/dvdoug/PHPCoordNorthAmerica/compare/v1.7.2...v1.7.3
 [1.7.2]: https://github.com/dvdoug/PHPCoordNorthAmerica/compare/v1.7.1...v1.7.2
 [1.7.1]: https://github.com/dvdoug/PHPCoordNorthAmerica/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/dvdoug/PHPCoordNorthAmerica/compare/v1.6.0...v1.7.0
