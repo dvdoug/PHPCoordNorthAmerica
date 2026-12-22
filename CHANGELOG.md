@@ -1,6 +1,10 @@
 # Changelog
 
 ## [Unreleased]
+### Added
+- Grid files for USA
+### Changed
+- Updates to extents for USA
 
 ## [1.7.3] - 2026-12-18
 ### Changed
